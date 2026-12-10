@@ -602,16 +602,6 @@
     "ModuleType": 1
   },
   {
-    "ModuleName": "Pages/インポートフォルダー1",
-    "State": 3,
-    "LockedBy": {
-      "UserName": "UNITY\\999D4610",
-      "Email": "example@example.com"
-    },
-    "LockDateTime": "2026-12-10T17:00:29.6578798+09:00",
-    "ModuleType": 6
-  },
-  {
     "ModuleName": "Pages/G番工事指令書",
     "State": 3,
     "LockedBy": {
